@@ -1,4 +1,5 @@
 **Student Dropout Risk Analysis and Prediction Using Machine Learning** 
+**Author: Xsmyv Okechukwu**
 
 **Problem Statement**
 
